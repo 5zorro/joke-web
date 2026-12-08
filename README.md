@@ -14,8 +14,8 @@ Uses: comedy (single webs, or two webs collided to build a set), getting unstuck
 raw material for content. The person writes the final content; everything the skill
 produces is a proposal.
 
-The method is in [`SKILL.md`](skills/joke-web/SKILL.md). It is a paraphrase of the book's exercises, not
-a copy; read the book for the real thing.
+The method is in [`SKILL.md`](skills/joke-web/SKILL.md). It is a paraphrase of the
+book's exercises, not a copy; read the book for the real thing.
 
 **Status: early.** Used by the maintainer for two comedy webs and two proxy searches
 inside unattended research runs (results in slow-thinking's
@@ -64,8 +64,8 @@ when you or Claude are stumped, or when you want a lot of raw material).
 To stay in the loop, keep the web in a [Freeplane](https://www.freeplane.org) mind map
 (open source). You draw the topic and your own words and mark nodes with the
 question-mark icon; `skills/joke-web/scripts/mm_web.py` grows the marked nodes (or
-every branch end) in the same file, in grey italics tagged `source=model`, so your nodes and the
-model's stay distinguishable. Reload, add your own associations, repeat.
+every branch end) in the same file, in grey italics tagged `source=model`, so your
+nodes and the model's stay distinguishable. Reload, add your own associations, repeat.
 
 To share a finished web as a picture, `skills/joke-web/scripts/to_mindmap.py` draws it
 as a radial SVG with the topic in the middle.
