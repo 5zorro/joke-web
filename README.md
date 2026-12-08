@@ -14,7 +14,7 @@ Uses: comedy (single webs, or two webs collided to build a set), getting unstuck
 raw material for content. The person writes the final content; everything the skill
 produces is a proposal.
 
-The method is in [`SKILL.md`](SKILL.md). It is a paraphrase of the book's exercises, not
+The method is in [`SKILL.md`](skills/joke-web/SKILL.md). It is a paraphrase of the book's exercises, not
 a copy; read the book for the real thing.
 
 **Status: early.** Used by the maintainer for two comedy webs and two proxy searches
@@ -31,6 +31,12 @@ That is variety, not funniness, which hasn't been tested. Method, data and limit
 
 ## Install
 
+As a Claude Code plugin (Claude Code 2.1.275 or later):
+
+```
+/plugin install joke-web --marketplace 5zorro/joke-web
+```
+
 The skill builds its web with the "blinded association web" defined in
 [slow-thinking](https://github.com/5zorro/slow-thinking), and expects that repo cloned
 beside this one:
@@ -41,21 +47,21 @@ git clone https://github.com/5zorro/joke-web.git
 ```
 
 The web needs many tiny model calls, each fresh and shown only one word.
-`scripts/blind_web.py` (Python, standard library only) makes them against a local
-[Ollama](https://ollama.com) model; without one, the agent falls back to one cheap
-subagent per word, which costs real tokens.
+`skills/joke-web/scripts/blind_web.py` (Python, standard library only) makes them
+against a local [Ollama](https://ollama.com) model; without one, the agent falls back
+to one cheap subagent per word, which costs real tokens.
 
-Then link the clone into your Claude skills folder, so the folder stays the one copy
-and `git pull` updates the skill:
+Without the plugin, link the skill's folder from the clone into your Claude skills
+folder, so the clone stays the one copy and `git pull` updates the skill:
 
 ```bash
 # Linux / macOS / WSL
-ln -s "$PWD/joke-web" ~/.claude/skills/joke-web
+ln -s "$PWD/joke-web/skills/joke-web" ~/.claude/skills/joke-web
 ```
 
 ```powershell
 # Windows (a junction needs no admin rights)
-New-Item -ItemType Junction -Path "$HOME\.claude\skills\joke-web" -Target "$PWD\joke-web"
+New-Item -ItemType Junction -Path "$HOME\.claude\skills\joke-web" -Target "$PWD\joke-web\skills\joke-web"
 ```
 
 Optionally, add a line to `~/.claude/CLAUDE.md` saying when to use it (for example:
@@ -65,12 +71,22 @@ when you or Claude are stumped, or when you want a lot of raw material).
 
 To stay in the loop, keep the web in a [Freeplane](https://www.freeplane.org) mind map
 (open source). You draw the topic and your own words and mark nodes with the
-question-mark icon; `scripts/mm_web.py` grows the marked nodes (or every branch end)
-in the same file, in grey italics tagged `source=model`, so your nodes and the
+question-mark icon; `skills/joke-web/scripts/mm_web.py` grows the marked nodes (or
+every branch end) in the same file, in grey italics tagged `source=model`, so your nodes and the
 model's stay distinguishable. Reload, add your own associations, repeat.
 
-To share a finished web as a picture, `scripts/to_mindmap.py` draws it as a radial SVG
-with the topic in the middle.
+To share a finished web as a picture, `skills/joke-web/scripts/to_mindmap.py` draws it
+as a radial SVG with the topic in the middle.
+
+## What it sends and stores
+
+- `blind_web.py` and `mm_web.py` send one word per call, never the topic, to an
+  Ollama server: by default the one on your own machine (`127.0.0.1:11434`), or the
+  address in `OLLAMA_HOST`. Nothing else leaves the machine.
+- Without Ollama, the web is built by subagents of your own Claude session instead,
+  each shown one word.
+- The scripts write only the files you name (`--json`, a mind map, an SVG). The skill
+  keeps no data of its own.
 
 ## Works with
 

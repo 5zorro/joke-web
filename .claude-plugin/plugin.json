@@ -1,0 +1,11 @@
+{
+  "name": "joke-web",
+  "displayName": "Joke web",
+  "version": "0.1.0",
+  "description": "Raw material for jokes and stuck problems: a small local model expands a topic into distant words without ever seeing the topic, each word is checked for wordplay, and every hit is forced back onto the topic.",
+  "author": { "name": "5zorro", "url": "https://github.com/5zorro" },
+  "homepage": "https://github.com/5zorro/joke-web",
+  "repository": "https://github.com/5zorro/joke-web",
+  "license": "AGPL-3.0-or-later",
+  "keywords": ["comedy", "jokes", "brainstorming", "lateral thinking", "ollama"]
+}

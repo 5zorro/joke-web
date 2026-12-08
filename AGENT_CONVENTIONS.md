@@ -7,8 +7,9 @@ Working rules for anyone changing this repo, human or coding agent.
 
 ## Rules
 
-1. **One home per rule.** The method lives in `SKILL.md`; the README summarises it and
-   links there. The blinded association web is defined only in slow-thinking's
+1. **One home per rule.** The method lives in `skills/joke-web/SKILL.md` (the repo is
+   a Claude Code plugin: manifest in `.claude-plugin/plugin.json`, whose `version` is
+   raised with every release); the README summarises it and links there. The blinded association web is defined only in slow-thinking's
    `slow-thinking.md`; this repo points to it and never restates it.
 2. **Paraphrase, don't copy.** The method comes from a published book. Describe it in
    your own words and credit the book; never paste its text or exercises.
