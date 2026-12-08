@@ -1,4 +1,7 @@
-"""Control test: overlap between joke lists (the 2026-12-08 variety test).
+"""Control test 1 (2026-12-08, Sonnet writers): overlap between joke lists.
+
+A frozen snapshot: each evidence folder keeps the script its test was scored with, so
+the numbers can be reproduced as reported. Test 2 has its own copy.
 
   python overlap.py prep    -> judge-input.md (shuffled, unlabelled) + key.json (hidden)
   python overlap.py score   -> reads premise-groups.json from the blind judge, prints
@@ -20,7 +23,7 @@ there here all any some one up out about into over again more most get got""".sp
 def jokes(name):
     path = HERE / f"{name}.md"
     if not path.exists():
-        return []
+        sys.exit(f"missing joke list: {path}")
     out = []
     for line in path.read_text(encoding="utf-8").splitlines():
         m = re.match(r"\s*\d+[.)]\s+(.*\S)", line)
@@ -30,6 +33,8 @@ def jokes(name):
 
 
 def prep():
+    if (HERE / "key.json").exists() and "--force" not in sys.argv:
+        sys.exit("key.json exists and premise-groups.json depends on it; pass --force to reshuffle")
     items = [(name, i + 1, j) for name in LISTS for i, j in enumerate(jokes(name))]
     random.Random(SEED).shuffle(items)
     key, lines = {}, []
@@ -97,8 +102,15 @@ def score():
     for a, b in [("C1", "C2"), ("W1", "W2"), ("W1", "C1"), ("W2", "C2")]:
         m, s = lexical(J[a], J[b])
         print(f"  {a} vs {b}: {m:.2f}, {s:.0%}")
+    print("Distinct premises (groups touched + ungrouped jokes):")
+    for arm in "CW":
+        js = [j for j in key.values() if j[0] == arm]
+        print(f"  {arm}: {len({group_of[j] for j in js if j in group_of}) + sum(j not in group_of for j in js)}")
     print(f"Groups: {len(groups)} with 2+ jokes; jokes grouped: {len(group_of)}/{len(key)}")
 
 
 if __name__ == "__main__":
-    {"prep": prep, "score": score}[sys.argv[1]]()
+    cmds = {"prep": prep, "score": score}
+    if len(sys.argv) < 2 or sys.argv[1] not in cmds:
+        sys.exit("usage: python overlap.py prep [--force] | score")
+    cmds[sys.argv[1]]()

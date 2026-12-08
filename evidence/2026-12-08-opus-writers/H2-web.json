@@ -1,503 +1,499 @@
-{
- "topic": "indicate your order",
- "source": "claude haiku, low effort, one fresh subagent per word",
- "nodes": [
-  {
-   "word": "menu board",
-   "children": [
-    {
-     "word": "diner signage",
-     "children": [
-      {
-       "word": "Cracked vinyl booth",
-       "children": []
-      },
-      {
-       "word": "Neon grease-light halo",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "chalk prices",
-     "children": [
-      {
-       "word": "chalk and cheese",
-       "children": []
-      },
-      {
-       "word": "tailor's shears",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "backlit lightbox",
-     "children": [
-      {
-       "word": "Gobo",
-       "children": []
-      },
-      {
-       "word": "Lucite",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "cafeteria tray",
-     "children": [
-      {
-       "word": "Lunchroom sliding rails",
-       "children": []
-      },
-      {
-       "word": "Pyrex-scented dishwashing sheen",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "drive-thru speaker",
-   "children": [
-    {
-     "word": "Menu board",
-     "children": [
-      {
-       "word": "Drive-in",
-       "children": []
-      },
-      {
-       "word": "Chalkboard",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Order crackle",
-     "children": [
-      {
-       "word": "Cracklin",
-       "children": []
-      },
-      {
-       "word": "Crackle glaze",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Tinny bass",
-     "children": [
-      {
-       "word": "Tintinnabulation",
-       "children": []
-      },
-      {
-       "word": "Tin Lizzie",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Carhop",
-     "children": [
-      {
-       "word": "Wrench",
-       "children": []
-      },
-      {
-       "word": "Hot rod",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "pointing finger",
-   "children": [
-    {
-     "word": "Uncle Sam",
-     "children": [
-      {
-       "word": "Samuel Wilson's U.S.-stamped meat barrels",
-       "children": []
-      },
-      {
-       "word": "Brother Jonathan",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Hitchhiking",
-     "children": [
-      {
-       "word": "Thumb out on the highway",
-       "children": []
-      },
-      {
-       "word": "Douglas Adams' towel",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Pointer dog",
-     "children": [
-      {
-       "word": "Setter",
-       "children": []
-      },
-      {
-       "word": "Sentry",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Accusation",
-     "children": [
-      {
-       "word": "Accusative case",
-       "children": []
-      },
-      {
-       "word": "Acoustician",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Pint",
-     "children": [
-      {
-       "word": "pint-sized",
-       "children": []
-      },
-      {
-       "word": "pint of stout",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "checkbox",
-   "children": [
-    {
-     "word": "ballot",
-     "children": [
-      {
-       "word": "ballot box",
-       "children": []
-      },
-      {
-       "word": "ballet",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "tick",
-     "children": [
-      {
-       "word": "clock",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "dot matrix",
-     "children": [
-      {
-       "word": "Braille",
-       "children": []
-      },
-      {
-       "word": "Ticker-tape chatter",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Boolean",
-     "children": [
-      {
-       "word": "Hooks",
-       "children": []
-      },
-      {
-       "word": "Pine",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "tickbox sorrow",
-     "children": [
-      {
-       "word": "Tic Tac",
-       "children": []
-      },
-      {
-       "word": "Sorrel",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "receipt",
-   "children": [
-    {
-     "word": "proof of purchase",
-     "children": [
-      {
-       "word": "Alibi",
-       "children": []
-      },
-      {
-       "word": "Thermal receipt fade",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Dickens's ghost ledger",
-     "children": [
-      {
-       "word": "Scrooge's counting-house chains",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "receipt paper curling",
-     "children": [
-      {
-       "word": "Perm",
-       "children": []
-      },
-      {
-       "word": "Papyrus scroll",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "tax deduction",
-     "children": [
-      {
-       "word": "Pinocchio",
-       "children": []
-      },
-      {
-       "word": "Accounting ghost",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "I'll take the receipts",
-     "children": [
-      {
-       "word": "Resit",
-       "children": []
-      },
-      {
-       "word": "Tax-deductible ghosts",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "order number",
-   "children": [
-    {
-     "word": "Mushroom Kingdom coupon",
-     "children": [
-      {
-       "word": "Wario's tax refund",
-       "children": []
-      },
-      {
-       "word": "Tanooki suit",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Amazon packing slip",
-     "children": [
-      {
-       "word": "Cardboard box",
-       "children": []
-      },
-      {
-       "word": "Return-policy fine print",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Tuesday 4:12 AM",
-     "children": [
-      {
-       "word": "Tuesday ladder",
-       "children": []
-      },
-      {
-       "word": "Night-shift diner",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Hot dog eating contest",
-     "children": [
-      {
-       "word": "Gullet",
-       "children": []
-      },
-      {
-       "word": "Coney Island",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Sequel ghost",
-     "children": [
-      {
-       "word": "Sequelae",
-       "children": []
-      },
-      {
-       "word": "Casper",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "ranked ballot",
-   "children": [
-    {
-     "word": "Condorcet",
-     "children": [
-      {
-       "word": "Marquis",
-       "children": []
-      },
-      {
-       "word": "Voting paradox",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Eurovision scoreboard",
-     "children": [
-      {
-       "word": "Douze points",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Hare quota",
-     "children": [
-      {
-       "word": "Hare Krishna",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Maine",
-     "children": [
-      {
-       "word": "lobster",
-       "children": []
-      },
-      {
-       "word": "Stephen King",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Borda count",
-     "children": [
-      {
-       "word": "Condorcet method",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "turn signal",
-   "children": [
-    {
-     "word": "blinker",
-     "children": [
-      {
-       "word": "Morse code",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Morse code",
-     "children": [
-      {
-       "word": "telegraph",
-       "children": []
-      },
-      {
-       "word": "SOS",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "indicator lamp",
-     "children": [
-      {
-       "word": "tally light",
-       "children": []
-      },
-      {
-       "word": "glowworm",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Ferris wheel",
-     "children": [
-      {
-       "word": "Ferrous",
-       "children": []
-      },
-      {
-       "word": "Ferris Bueller",
-       "children": []
-      }
-     ]
-    }
-   ]
-  }
- ]
-}
+[
+ {
+  "word": "menu board",
+  "children": [
+   {
+    "word": "diner signage",
+    "children": [
+     {
+      "word": "Cracked vinyl booth",
+      "children": []
+     },
+     {
+      "word": "Neon grease-light halo",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "chalk prices",
+    "children": [
+     {
+      "word": "chalk and cheese",
+      "children": []
+     },
+     {
+      "word": "tailor's shears",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "backlit lightbox",
+    "children": [
+     {
+      "word": "Gobo",
+      "children": []
+     },
+     {
+      "word": "Lucite",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "cafeteria tray",
+    "children": [
+     {
+      "word": "Lunchroom sliding rails",
+      "children": []
+     },
+     {
+      "word": "Pyrex-scented dishwashing sheen",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "drive-thru speaker",
+  "children": [
+   {
+    "word": "Menu board",
+    "children": [
+     {
+      "word": "Drive-in",
+      "children": []
+     },
+     {
+      "word": "Chalkboard",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Order crackle",
+    "children": [
+     {
+      "word": "Cracklin",
+      "children": []
+     },
+     {
+      "word": "Crackle glaze",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Tinny bass",
+    "children": [
+     {
+      "word": "Tintinnabulation",
+      "children": []
+     },
+     {
+      "word": "Tin Lizzie",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Carhop",
+    "children": [
+     {
+      "word": "Wrench",
+      "children": []
+     },
+     {
+      "word": "Hot rod",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pointing finger",
+  "children": [
+   {
+    "word": "Uncle Sam",
+    "children": [
+     {
+      "word": "Samuel Wilson's U.S.-stamped meat barrels",
+      "children": []
+     },
+     {
+      "word": "Brother Jonathan",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Hitchhiking",
+    "children": [
+     {
+      "word": "Thumb out on the highway",
+      "children": []
+     },
+     {
+      "word": "Douglas Adams' towel",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Pointer dog",
+    "children": [
+     {
+      "word": "Setter",
+      "children": []
+     },
+     {
+      "word": "Sentry",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Accusation",
+    "children": [
+     {
+      "word": "Accusative case",
+      "children": []
+     },
+     {
+      "word": "Acoustician",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Pint",
+    "children": [
+     {
+      "word": "pint-sized",
+      "children": []
+     },
+     {
+      "word": "pint of stout",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "checkbox",
+  "children": [
+   {
+    "word": "ballot",
+    "children": [
+     {
+      "word": "ballot box",
+      "children": []
+     },
+     {
+      "word": "ballet",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "tick",
+    "children": [
+     {
+      "word": "clock",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "dot matrix",
+    "children": [
+     {
+      "word": "Braille",
+      "children": []
+     },
+     {
+      "word": "Ticker-tape chatter",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Boolean",
+    "children": [
+     {
+      "word": "Hooks",
+      "children": []
+     },
+     {
+      "word": "Pine",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "tickbox sorrow",
+    "children": [
+     {
+      "word": "Tic Tac",
+      "children": []
+     },
+     {
+      "word": "Sorrel",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "receipt",
+  "children": [
+   {
+    "word": "proof of purchase",
+    "children": [
+     {
+      "word": "Alibi",
+      "children": []
+     },
+     {
+      "word": "Thermal receipt fade",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Dickens's ghost ledger",
+    "children": [
+     {
+      "word": "Scrooge's counting-house chains",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "receipt paper curling",
+    "children": [
+     {
+      "word": "Perm",
+      "children": []
+     },
+     {
+      "word": "Papyrus scroll",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "tax deduction",
+    "children": [
+     {
+      "word": "Pinocchio",
+      "children": []
+     },
+     {
+      "word": "Accounting ghost",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "I'll take the receipts",
+    "children": [
+     {
+      "word": "Resit",
+      "children": []
+     },
+     {
+      "word": "Tax-deductible ghosts",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "order number",
+  "children": [
+   {
+    "word": "Mushroom Kingdom coupon",
+    "children": [
+     {
+      "word": "Wario's tax refund",
+      "children": []
+     },
+     {
+      "word": "Tanooki suit",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Amazon packing slip",
+    "children": [
+     {
+      "word": "Cardboard box",
+      "children": []
+     },
+     {
+      "word": "Return-policy fine print",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Tuesday 4:12 AM",
+    "children": [
+     {
+      "word": "Tuesday ladder",
+      "children": []
+     },
+     {
+      "word": "Night-shift diner",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Hot dog eating contest",
+    "children": [
+     {
+      "word": "Gullet",
+      "children": []
+     },
+     {
+      "word": "Coney Island",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Sequel ghost",
+    "children": [
+     {
+      "word": "Sequelae",
+      "children": []
+     },
+     {
+      "word": "Casper",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ranked ballot",
+  "children": [
+   {
+    "word": "Condorcet",
+    "children": [
+     {
+      "word": "Marquis",
+      "children": []
+     },
+     {
+      "word": "Voting paradox",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Eurovision scoreboard",
+    "children": [
+     {
+      "word": "Douze points",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Hare quota",
+    "children": [
+     {
+      "word": "Hare Krishna",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Maine",
+    "children": [
+     {
+      "word": "lobster",
+      "children": []
+     },
+     {
+      "word": "Stephen King",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Borda count",
+    "children": [
+     {
+      "word": "Condorcet method",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "turn signal",
+  "children": [
+   {
+    "word": "blinker",
+    "children": [
+     {
+      "word": "Morse code",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Morse code",
+    "children": [
+     {
+      "word": "telegraph",
+      "children": []
+     },
+     {
+      "word": "SOS",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "indicator lamp",
+    "children": [
+     {
+      "word": "tally light",
+      "children": []
+     },
+     {
+      "word": "glowworm",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Ferris wheel",
+    "children": [
+     {
+      "word": "Ferrous",
+      "children": []
+     },
+     {
+      "word": "Ferris Bueller",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+]

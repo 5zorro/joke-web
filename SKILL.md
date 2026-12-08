@@ -6,7 +6,7 @@ description: Generate a pile of weird raw material with a joke web, a structured
 # Joke web
 
 Status: **early.** Written 2026-12-04 from the maintainer's summary of the book's
-exercises; used four times since (see README.md). Paths below are relative to this
+exercises; how much it has been used and tested is in README.md. Paths below are relative to this
 skill's folder: run the scripts as `python <this skill's folder>/scripts/...`.
 
 ## Uses
@@ -42,8 +42,9 @@ audiences with their own house style of humour (for example a self-deprecating m
 group) need that style in mind.
 
 **Audience:** write down, before building the web, the audience's stories and
-references (a cultural narrative, a shared history, a fandom) and two or three traits
-(a control freak, a perfectionist). These are the lens for Step 4. Keep them **out of
+references (a cultural narrative, a shared history, a fandom) and two or three traits.
+For example: a customer-service background (the story) and agreeable, conflict-avoidant
+(the traits). These are the lens for Step 4. Keep them **out of
 the web**: layer 1 is written about the topic alone, so the blind layers stay free.
 
 ## Step 2: Build the web
@@ -93,7 +94,8 @@ juxtaposition, irony, and "if this were true, what would follow?" Taking a nonse
 link seriously (how is a raven like a writing desk?) is where setups come from.
 
 **Through the audience lens:** tag each joke with the audience trait or story it uses
-(for example D = deliverance story, C = control). Jokes that use two rank highest.
+(for the example audience above: S = service background, A = agreeable). Jokes that
+use two rank highest.
 Bridges from your own knowledge rather than the web (a myth, a scripture, a
 historical event) are allowed; mark them as yours.
 

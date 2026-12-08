@@ -1,5 +1,8 @@
 """Control test 2 (2026-12-08, Opus writers): overlap between joke lists.
 
+A frozen snapshot: each evidence folder keeps the script its test was scored with, so
+the numbers can be reproduced as reported. Test 1 has its own copy.
+
   python overlap.py prep    -> judge-input.md (shuffled, unlabelled) + key.json (hidden)
   python overlap.py score   -> reads premise-groups.json from the blind judge and prints,
                                per arm, the pair overlap, the share matching the control,
@@ -18,12 +21,14 @@ SEED = 20261208  # fixed so the shuffle can be reproduced
 def jokes(name):
     path = HERE / f"{name}.md"
     if not path.exists():
-        return []
+        sys.exit(f"missing joke list: {path}")
     return [m.group(1) for line in path.read_text(encoding="utf-8").splitlines()
             if (m := re.match(r"\s*\d+[.)]\s+(.*\S)", line))]
 
 
 def prep():
+    if (HERE / "key.json").exists() and "--force" not in sys.argv:
+        sys.exit("key.json exists and premise-groups.json depends on it; pass --force to reshuffle")
     items = [(name, i + 1, j) for name in LISTS for i, j in enumerate(jokes(name))]
     random.Random(SEED).shuffle(items)
     key, lines = {}, []
@@ -64,4 +69,7 @@ def score():
 
 
 if __name__ == "__main__":
-    {"prep": prep, "score": score}[sys.argv[1]]()
+    cmds = {"prep": prep, "score": score}
+    if len(sys.argv) < 2 or sys.argv[1] not in cmds:
+        sys.exit("usage: python overlap.py prep [--force] | score")
+    cmds[sys.argv[1]]()

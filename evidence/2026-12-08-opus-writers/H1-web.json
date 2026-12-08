@@ -1,509 +1,505 @@
-{
- "topic": "indicate your order",
- "source": "claude haiku, low effort, one fresh subagent per word",
- "nodes": [
-  {
-   "word": "drive-thru speaker",
-   "children": [
-    {
-     "word": "menu board",
-     "children": [
-      {
-       "word": "scroll",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "crackling",
-     "children": [
-      {
-       "word": "crackling fire",
-       "children": []
-      },
-      {
-       "word": "Rice Krispies",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "feedback loop",
-     "children": [
-      {
-       "word": "Larsen effect",
-       "children": []
-      },
-      {
-       "word": "Ouroboros",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "tinny",
-     "children": [
-      {
-       "word": "tinny tin can",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "menu board",
-   "children": [
-    {
-     "word": "Chalk dust",
-     "children": [
-      {
-       "word": "Chalk outline",
-       "children": []
-      },
-      {
-       "word": "Blackboard eraser",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Drive-thru speaker",
-     "children": [
-      {
-       "word": "Drive-thru window",
-       "children": []
-      },
-      {
-       "word": "Hush puppy",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Cafeteria lunch line",
-     "children": [
-      {
-       "word": "Espresso shot",
-       "children": []
-      },
-      {
-       "word": "Lunch lady's hairnet",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Neon sign flicker",
-     "children": [
-      {
-       "word": "Vacancy",
-       "children": []
-      },
-      {
-       "word": "Ballast",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Blackboard tallies",
-     "children": [
-      {
-       "word": "Ouija",
-       "children": []
-      },
-      {
-       "word": "cricket scoreboard",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "checkbox",
-   "children": [
-    {
-     "word": "Chessboard",
-     "children": [
-      {
-       "word": "Checkers",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Tick mark",
-     "children": [
-      {
-       "word": "Ticket stub",
-       "children": []
-      },
-      {
-       "word": "Tick-tock clock",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Bank deposit slip",
-     "children": [
-      {
-       "word": "Paying-in book",
-       "children": []
-      },
-      {
-       "word": "Lottery stub",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Permission box",
-     "children": [
-      {
-       "word": "Velvet rope",
-       "children": []
-      },
-      {
-       "word": "Hall pass",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Yes/no switch",
-     "children": [
-      {
-       "word": "Flip-flop",
-       "children": []
-      },
-      {
-       "word": "Dead man's switch",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "pointing finger",
-   "children": [
-    {
-     "word": "Index",
-     "children": [
-      {
-       "word": "catalog",
-       "children": []
-      },
-      {
-       "word": "finger",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Accusation",
-     "children": [
-      {
-       "word": "Scapegoat",
-       "children": []
-      },
-      {
-       "word": "Accordion",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Uncle Sam",
-     "children": [
-      {
-       "word": "Samuel Wilson",
-       "children": []
-      },
-      {
-       "word": "Yankee Doodle",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Creation of Adam",
-     "children": [
-      {
-       "word": "Mona Lisa",
-       "children": []
-      },
-      {
-       "word": "Forbidden fruit",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Pointer",
-     "children": [
-      {
-       "word": "Gnomon",
-       "children": []
-      },
-      {
-       "word": "Pointer Sisters",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "combo number",
-   "children": [
-    {
-     "word": "combo breaker",
-     "children": [
-      {
-       "word": "circuit breaker",
-       "children": []
-      },
-      {
-       "word": "kombucha",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "tumbler lock",
-     "children": [
-      {
-       "word": "Tumbleweed",
-       "children": []
-      },
-      {
-       "word": "Highball glass",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Ocean's Eleven",
-     "children": [
-      {
-       "word": "Hamburger",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Fibonacci",
-     "children": [
-      {
-       "word": "Sunflower seeds",
-       "children": []
-      },
-      {
-       "word": "Golden ratio",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Taco Bell value meal",
-     "children": [
-      {
-       "word": "Cheap Tuesday budget",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "receipt",
-   "children": [
-    {
-     "word": "Cash register",
-     "children": [
-      {
-       "word": "Ka-ching",
-       "children": []
-      },
-      {
-       "word": "Pinball tilt",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Carbon paper",
-     "children": [
-      {
-       "word": "Dirty fingers",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Paper trail",
-     "children": [
-      {
-       "word": "Hansel",
-       "children": []
-      },
-      {
-       "word": "Tracing paper",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Receipt-ism",
-     "children": [
-      {
-       "word": "Receipts",
-       "children": []
-      },
-      {
-       "word": "Thermal paper",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Tax deduction",
-     "children": [
-      {
-       "word": "Shoebox",
-       "children": []
-      },
-      {
-       "word": "Loophole",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "alphabetical sequence",
-   "children": [
-    {
-     "word": "alphabetical order",
-     "children": [
-      {
-       "word": "Zyzzyva",
-       "children": []
-      },
-      {
-       "word": "Abecedarian",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "ABC song",
-     "children": [
-      {
-       "word": "Jackson Five",
-       "children": []
-      },
-      {
-       "word": "abacus",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "spelling bee",
-     "children": [
-      {
-       "word": "Anagram",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "Zebra crossing",
-     "children": [
-      {
-       "word": "pedestrian right of way",
-       "children": []
-      },
-      {
-       "word": "Abbey Road",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "primer on lettering",
-     "children": [
-      {
-       "word": "gesso",
-       "children": []
-      },
-      {
-       "word": "abecedarium",
-       "children": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "word": "turn signal",
-   "children": [
-    {
-     "word": "blinker",
-     "children": [
-      {
-       "word": "Morse code",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "winker",
-     "children": [
-      {
-       "word": "Cheshire grin",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "merge",
-     "children": [
-      {
-       "word": "mergesort",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "clicking",
-     "children": [
-      {
-       "word": "Kaleidoscope-like \"clicking\" of a phone's ratchet",
-       "children": []
-      }
-     ]
-    },
-    {
-     "word": "hand signal",
-     "children": [
-      {
-       "word": "semaphore",
-       "children": []
-      },
-      {
-       "word": "tic-tac",
-       "children": []
-      }
-     ]
-    }
-   ]
-  }
- ]
-}
+[
+ {
+  "word": "drive-thru speaker",
+  "children": [
+   {
+    "word": "menu board",
+    "children": [
+     {
+      "word": "scroll",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "crackling",
+    "children": [
+     {
+      "word": "crackling fire",
+      "children": []
+     },
+     {
+      "word": "Rice Krispies",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "feedback loop",
+    "children": [
+     {
+      "word": "Larsen effect",
+      "children": []
+     },
+     {
+      "word": "Ouroboros",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "tinny",
+    "children": [
+     {
+      "word": "tinny tin can",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "menu board",
+  "children": [
+   {
+    "word": "Chalk dust",
+    "children": [
+     {
+      "word": "Chalk outline",
+      "children": []
+     },
+     {
+      "word": "Blackboard eraser",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Drive-thru speaker",
+    "children": [
+     {
+      "word": "Drive-thru window",
+      "children": []
+     },
+     {
+      "word": "Hush puppy",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Cafeteria lunch line",
+    "children": [
+     {
+      "word": "Espresso shot",
+      "children": []
+     },
+     {
+      "word": "Lunch lady's hairnet",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Neon sign flicker",
+    "children": [
+     {
+      "word": "Vacancy",
+      "children": []
+     },
+     {
+      "word": "Ballast",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Blackboard tallies",
+    "children": [
+     {
+      "word": "Ouija",
+      "children": []
+     },
+     {
+      "word": "cricket scoreboard",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "checkbox",
+  "children": [
+   {
+    "word": "Chessboard",
+    "children": [
+     {
+      "word": "Checkers",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Tick mark",
+    "children": [
+     {
+      "word": "Ticket stub",
+      "children": []
+     },
+     {
+      "word": "Tick-tock clock",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Bank deposit slip",
+    "children": [
+     {
+      "word": "Paying-in book",
+      "children": []
+     },
+     {
+      "word": "Lottery stub",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Permission box",
+    "children": [
+     {
+      "word": "Velvet rope",
+      "children": []
+     },
+     {
+      "word": "Hall pass",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Yes/no switch",
+    "children": [
+     {
+      "word": "Flip-flop",
+      "children": []
+     },
+     {
+      "word": "Dead man's switch",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pointing finger",
+  "children": [
+   {
+    "word": "Index",
+    "children": [
+     {
+      "word": "catalog",
+      "children": []
+     },
+     {
+      "word": "finger",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Accusation",
+    "children": [
+     {
+      "word": "Scapegoat",
+      "children": []
+     },
+     {
+      "word": "Accordion",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Uncle Sam",
+    "children": [
+     {
+      "word": "Samuel Wilson",
+      "children": []
+     },
+     {
+      "word": "Yankee Doodle",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Creation of Adam",
+    "children": [
+     {
+      "word": "Mona Lisa",
+      "children": []
+     },
+     {
+      "word": "Forbidden fruit",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Pointer",
+    "children": [
+     {
+      "word": "Gnomon",
+      "children": []
+     },
+     {
+      "word": "Pointer Sisters",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "combo number",
+  "children": [
+   {
+    "word": "combo breaker",
+    "children": [
+     {
+      "word": "circuit breaker",
+      "children": []
+     },
+     {
+      "word": "kombucha",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "tumbler lock",
+    "children": [
+     {
+      "word": "Tumbleweed",
+      "children": []
+     },
+     {
+      "word": "Highball glass",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Ocean's Eleven",
+    "children": [
+     {
+      "word": "Hamburger",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Fibonacci",
+    "children": [
+     {
+      "word": "Sunflower seeds",
+      "children": []
+     },
+     {
+      "word": "Golden ratio",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Taco Bell value meal",
+    "children": [
+     {
+      "word": "Cheap Tuesday budget",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "receipt",
+  "children": [
+   {
+    "word": "Cash register",
+    "children": [
+     {
+      "word": "Ka-ching",
+      "children": []
+     },
+     {
+      "word": "Pinball tilt",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Carbon paper",
+    "children": [
+     {
+      "word": "Dirty fingers",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Paper trail",
+    "children": [
+     {
+      "word": "Hansel",
+      "children": []
+     },
+     {
+      "word": "Tracing paper",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Receipt-ism",
+    "children": [
+     {
+      "word": "Receipts",
+      "children": []
+     },
+     {
+      "word": "Thermal paper",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Tax deduction",
+    "children": [
+     {
+      "word": "Shoebox",
+      "children": []
+     },
+     {
+      "word": "Loophole",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "alphabetical sequence",
+  "children": [
+   {
+    "word": "alphabetical order",
+    "children": [
+     {
+      "word": "Zyzzyva",
+      "children": []
+     },
+     {
+      "word": "Abecedarian",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "ABC song",
+    "children": [
+     {
+      "word": "Jackson Five",
+      "children": []
+     },
+     {
+      "word": "abacus",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "spelling bee",
+    "children": [
+     {
+      "word": "Anagram",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Zebra crossing",
+    "children": [
+     {
+      "word": "pedestrian right of way",
+      "children": []
+     },
+     {
+      "word": "Abbey Road",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "primer on lettering",
+    "children": [
+     {
+      "word": "gesso",
+      "children": []
+     },
+     {
+      "word": "abecedarium",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "turn signal",
+  "children": [
+   {
+    "word": "blinker",
+    "children": [
+     {
+      "word": "Morse code",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "winker",
+    "children": [
+     {
+      "word": "Cheshire grin",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "merge",
+    "children": [
+     {
+      "word": "mergesort",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "clicking",
+    "children": [
+     {
+      "word": "Kaleidoscope-like \"clicking\" of a phone's ratchet",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "hand signal",
+    "children": [
+     {
+      "word": "semaphore",
+      "children": []
+     },
+     {
+      "word": "tic-tac",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+]

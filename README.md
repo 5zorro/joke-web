@@ -17,9 +17,10 @@ produces is a proposal.
 The method is in [`SKILL.md`](SKILL.md). It is a paraphrase of the book's exercises, not
 a copy; read the book for the real thing.
 
-**Status: early.** Used four times by the maintainer: two comedy webs, and two proxy
-searches inside unattended research runs (results in slow-thinking's
-[EVIDENCE.md](https://github.com/5zorro/slow-thinking/blob/main/EVIDENCE.md)).
+**Status: early.** Used by the maintainer for two comedy webs and two proxy searches
+inside unattended research runs (results in slow-thinking's
+[EVIDENCE.md](https://github.com/5zorro/slow-thinking/blob/main/EVIDENCE.md)), and in
+the two controlled tests below.
 
 **Does it help?** In two controlled tests (same prompt, fresh agents, a blind judge
 grouping jokes by premise), writers using the web produced more varied jokes than
