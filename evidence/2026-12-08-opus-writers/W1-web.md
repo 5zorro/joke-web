@@ -1,0 +1,125 @@
+- menu board
+  - Griddle
+    - Pancake
+    - Griddle-scramble
+  - Static
+    - White noise
+    - Stillness
+  - Decision paralysis
+    - Analysis paralysis
+    - Overchoice
+  - Neon
+    - Cyberpunk
+    - Electric buzz
+  - Script
+    - Manuscript
+    - Typewriter
+- drive-thru speaker
+  - Static
+    - White noise
+    - Stillness
+  - Fast food
+    - Drive-thru
+    - Grease
+  - Monotone
+    - Gray
+    - Droning
+  - Convenience
+    - Instant
+    - Short-cut
+  - Transmission
+    - Gearbox
+    - Signal
+- pointing finger
+  - Accusation
+    - Indictment
+    - Finger-point
+  - Index
+    - Fingerprint
+    - Codex
+  - Muzzle_loader
+    - Ironclad
+    - Dog
+  - Tactus
+    - Tactile
+    - Tactus (the software)
+  - Scapegoat
+    - Chaperone
+    - Innocent victim
+- order number
+  - Receipt
+    - Audit
+    - Receipt (Slang: "Proof")
+  - Sequence
+    - DNA
+    - Chronology
+  - Queue
+    - Line
+    - Trio
+  - Chronology
+    - Timeline
+    - Echoes
+  - Arbitration
+    - Mediation
+    - Trident
+- checkbox
+  - Tick
+    - Clock
+    - Tock
+  - To-do list
+    - Productivity
+    - Checkmark
+  - Checkmate
+    - Finality
+    - Woodblock
+  - Square
+    - Rubik's
+    - Tesseract
+  - Verification
+    - Checkmark
+    - Blue Badge
+- receipt
+  - Paper trail
+    - Breadcrumbs
+    - Ink
+  - Receipt-ing (slang)
+    - Receipts
+    - Proof
+  - Seize
+    - Grabbable
+    - Seizure
+  - Tithe
+    - Tether
+    - Titheling
+- ranked ballot
+  - Tally
+    - Abacus
+    - Tally-ho
+  - Preference
+    - Pick
+    - Velvet
+  - Choice
+    - Fork in the road
+    - Echo
+  - Order
+    - Monastery
+    - Mandate
+  - Weighted
+    - Gym equipment
+    - Treadmill
+- combo meal
+  - fast food
+    - Drive-thru
+    - Grease
+  - synergy
+    - Cuckoo
+    - Beehive
+  - bundle
+    - Harvest
+    - Twine
+  - harmonic
+    - Resonance
+    - Geometry
+  - trio
+    - Trident
+    - Three-way

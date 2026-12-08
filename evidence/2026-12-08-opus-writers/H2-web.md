@@ -1,0 +1,113 @@
+- menu board
+  - diner signage
+    - Cracked vinyl booth
+    - Neon grease-light halo
+  - chalk prices
+    - chalk and cheese
+    - tailor's shears
+  - backlit lightbox
+    - Gobo
+    - Lucite
+  - cafeteria tray
+    - Lunchroom sliding rails
+    - Pyrex-scented dishwashing sheen
+- drive-thru speaker
+  - Menu board
+    - Drive-in
+    - Chalkboard
+  - Order crackle
+    - Cracklin
+    - Crackle glaze
+  - Tinny bass
+    - Tintinnabulation
+    - Tin Lizzie
+  - Carhop
+    - Wrench
+    - Hot rod
+- pointing finger
+  - Uncle Sam
+    - Samuel Wilson's U.S.-stamped meat barrels
+    - Brother Jonathan
+  - Hitchhiking
+    - Thumb out on the highway
+    - Douglas Adams' towel
+  - Pointer dog
+    - Setter
+    - Sentry
+  - Accusation
+    - Accusative case
+    - Acoustician
+  - Pint
+    - pint-sized
+    - pint of stout
+- checkbox
+  - ballot
+    - ballot box
+    - ballet
+  - tick
+    - clock
+  - dot matrix
+    - Braille
+    - Ticker-tape chatter
+  - Boolean
+    - Hooks
+    - Pine
+  - tickbox sorrow
+    - Tic Tac
+    - Sorrel
+- receipt
+  - proof of purchase
+    - Alibi
+    - Thermal receipt fade
+  - Dickens's ghost ledger
+    - Scrooge's counting-house chains
+  - receipt paper curling
+    - Perm
+    - Papyrus scroll
+  - tax deduction
+    - Pinocchio
+    - Accounting ghost
+  - I'll take the receipts
+    - Resit
+    - Tax-deductible ghosts
+- order number
+  - Mushroom Kingdom coupon
+    - Wario's tax refund
+    - Tanooki suit
+  - Amazon packing slip
+    - Cardboard box
+    - Return-policy fine print
+  - Tuesday 4:12 AM
+    - Tuesday ladder
+    - Night-shift diner
+  - Hot dog eating contest
+    - Gullet
+    - Coney Island
+  - Sequel ghost
+    - Sequelae
+    - Casper
+- ranked ballot
+  - Condorcet
+    - Marquis
+    - Voting paradox
+  - Eurovision scoreboard
+    - Douze points
+  - Hare quota
+    - Hare Krishna
+  - Maine
+    - lobster
+    - Stephen King
+  - Borda count
+    - Condorcet method
+- turn signal
+  - blinker
+    - Morse code
+  - Morse code
+    - telegraph
+    - SOS
+  - indicator lamp
+    - tally light
+    - glowworm
+  - Ferris wheel
+    - Ferrous
+    - Ferris Bueller

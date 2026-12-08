@@ -1,0 +1,128 @@
+- menu board
+  - Neon
+    - Cyberpunk
+    - Fluorescent
+  - Fast-food
+    - Drive-thru
+    - Convenience
+  - Decision-paralysis
+    - Stalemate
+    - Tangled-web
+  - Chalkboard
+    - Dusty
+    - Eureka
+  - Selection
+    - Curated
+    - Sieve
+- pointing finger
+  - Accusation
+    - Fingerprint
+    - Guilty
+  - Index
+    - Fingerprint
+    - Library
+  - Mime
+    - Silent cinema
+    - Mimeograph
+  - Scapegoat
+    - Kidnapped
+    - Gravel
+  - Pointy
+    - Stiletto
+    - Needlework
+- checkbox
+  - Tick
+    - Metronome
+    - Ticking clock
+  - To-do
+    - Checklist
+    - Dominoes
+  - Checkered
+    - Chessboard
+    - Checkered flag
+  - Satisfied
+    - Satiety
+    - Fullness
+  - Binary
+    - Monochrome
+    - Split_decision
+- drive-thru speaker
+  - grease-stained
+    - Garage
+    - Grime
+  - static
+    - White noise
+    - Stillness
+  - convenience
+    - Instant
+    - Shortcut
+  - monotone
+    - Drone
+    - Gray
+  - window-shopping
+    - Curiosity
+    - Glass
+- take a number
+  - Lottery
+    - Jackpot
+    - Ticket
+  - Waiting room
+    - Patience
+    - Sterile
+  - Queue
+    - Line
+    - Cue
+  - Bingo
+    - Checkered
+    - Sudden epiphany
+  - Queueing
+    - Waiting
+    - Lineup
+- ranking
+  - Podium
+    - Gold medal
+    - Mime
+  - Ladder
+    - Clamber
+    - Rung
+  - Tiers
+    - T-shirt
+    - Terraces
+  - Syllabus
+    - Silicone
+    - Choral
+  - Elo
+    - Hello
+    - Luminous
+- turn signal
+  - Blinker
+    - Turn signal
+    - Blinky
+  - Decision
+    - Crossroads
+    - Dichotomy
+  - Precursor
+    - Prelude
+    - Tectonic
+  - Amber
+    - Fossilized resin
+    - Amber alert
+  - Intent
+    - Sentience
+    - Inkwell
+- waiter's notepad
+  - Pencil lead
+    - Graphite
+    - Sketching
+  - Check
+    - Checkmate
+    - Tic-tac-toe
+  - Checkmate
+    - Endgame
+    - Grandmaster
+  - Carbon paper
+    - Duplicates
+    - Graphite
+  - Clatter
+    - Chamber pots
+    - Cacophony

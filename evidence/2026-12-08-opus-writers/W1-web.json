@@ -1,0 +1,549 @@
+[
+ {
+  "word": "menu board",
+  "children": [
+   {
+    "word": "Griddle",
+    "children": [
+     {
+      "word": "Pancake",
+      "children": []
+     },
+     {
+      "word": "Griddle-scramble",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Static",
+    "children": [
+     {
+      "word": "White noise",
+      "children": []
+     },
+     {
+      "word": "Stillness",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Decision paralysis",
+    "children": [
+     {
+      "word": "Analysis paralysis",
+      "children": []
+     },
+     {
+      "word": "Overchoice",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Neon",
+    "children": [
+     {
+      "word": "Cyberpunk",
+      "children": []
+     },
+     {
+      "word": "Electric buzz",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Script",
+    "children": [
+     {
+      "word": "Manuscript",
+      "children": []
+     },
+     {
+      "word": "Typewriter",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "drive-thru speaker",
+  "children": [
+   {
+    "word": "Static",
+    "children": [
+     {
+      "word": "White noise",
+      "children": []
+     },
+     {
+      "word": "Stillness",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Fast food",
+    "children": [
+     {
+      "word": "Drive-thru",
+      "children": []
+     },
+     {
+      "word": "Grease",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Monotone",
+    "children": [
+     {
+      "word": "Gray",
+      "children": []
+     },
+     {
+      "word": "Droning",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Convenience",
+    "children": [
+     {
+      "word": "Instant",
+      "children": []
+     },
+     {
+      "word": "Short-cut",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Transmission",
+    "children": [
+     {
+      "word": "Gearbox",
+      "children": []
+     },
+     {
+      "word": "Signal",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pointing finger",
+  "children": [
+   {
+    "word": "Accusation",
+    "children": [
+     {
+      "word": "Indictment",
+      "children": []
+     },
+     {
+      "word": "Finger-point",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Index",
+    "children": [
+     {
+      "word": "Fingerprint",
+      "children": []
+     },
+     {
+      "word": "Codex",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Muzzle_loader",
+    "children": [
+     {
+      "word": "Ironclad",
+      "children": []
+     },
+     {
+      "word": "Dog",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Tactus",
+    "children": [
+     {
+      "word": "Tactile",
+      "children": []
+     },
+     {
+      "word": "Tactus (the software)",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Scapegoat",
+    "children": [
+     {
+      "word": "Chaperone",
+      "children": []
+     },
+     {
+      "word": "Innocent victim",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "order number",
+  "children": [
+   {
+    "word": "Receipt",
+    "children": [
+     {
+      "word": "Audit",
+      "children": []
+     },
+     {
+      "word": "Receipt (Slang: \"Proof\")",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Sequence",
+    "children": [
+     {
+      "word": "DNA",
+      "children": []
+     },
+     {
+      "word": "Chronology",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Queue",
+    "children": [
+     {
+      "word": "Line",
+      "children": []
+     },
+     {
+      "word": "Trio",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Chronology",
+    "children": [
+     {
+      "word": "Timeline",
+      "children": []
+     },
+     {
+      "word": "Echoes",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Arbitration",
+    "children": [
+     {
+      "word": "Mediation",
+      "children": []
+     },
+     {
+      "word": "Trident",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "checkbox",
+  "children": [
+   {
+    "word": "Tick",
+    "children": [
+     {
+      "word": "Clock",
+      "children": []
+     },
+     {
+      "word": "Tock",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "To-do list",
+    "children": [
+     {
+      "word": "Productivity",
+      "children": []
+     },
+     {
+      "word": "Checkmark",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Checkmate",
+    "children": [
+     {
+      "word": "Finality",
+      "children": []
+     },
+     {
+      "word": "Woodblock",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Square",
+    "children": [
+     {
+      "word": "Rubik's",
+      "children": []
+     },
+     {
+      "word": "Tesseract",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Verification",
+    "children": [
+     {
+      "word": "Checkmark",
+      "children": []
+     },
+     {
+      "word": "Blue Badge",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "receipt",
+  "children": [
+   {
+    "word": "Paper trail",
+    "children": [
+     {
+      "word": "Breadcrumbs",
+      "children": []
+     },
+     {
+      "word": "Ink",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Receipt-ing (slang)",
+    "children": [
+     {
+      "word": "Receipts",
+      "children": []
+     },
+     {
+      "word": "Proof",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Seize",
+    "children": [
+     {
+      "word": "Grabbable",
+      "children": []
+     },
+     {
+      "word": "Seizure",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Tithe",
+    "children": [
+     {
+      "word": "Tether",
+      "children": []
+     },
+     {
+      "word": "Titheling",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ranked ballot",
+  "children": [
+   {
+    "word": "Tally",
+    "children": [
+     {
+      "word": "Abacus",
+      "children": []
+     },
+     {
+      "word": "Tally-ho",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Preference",
+    "children": [
+     {
+      "word": "Pick",
+      "children": []
+     },
+     {
+      "word": "Velvet",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Choice",
+    "children": [
+     {
+      "word": "Fork in the road",
+      "children": []
+     },
+     {
+      "word": "Echo",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Order",
+    "children": [
+     {
+      "word": "Monastery",
+      "children": []
+     },
+     {
+      "word": "Mandate",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Weighted",
+    "children": [
+     {
+      "word": "Gym equipment",
+      "children": []
+     },
+     {
+      "word": "Treadmill",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "combo meal",
+  "children": [
+   {
+    "word": "fast food",
+    "children": [
+     {
+      "word": "Drive-thru",
+      "children": []
+     },
+     {
+      "word": "Grease",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "synergy",
+    "children": [
+     {
+      "word": "Cuckoo",
+      "children": []
+     },
+     {
+      "word": "Beehive",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "bundle",
+    "children": [
+     {
+      "word": "Harvest",
+      "children": []
+     },
+     {
+      "word": "Twine",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "harmonic",
+    "children": [
+     {
+      "word": "Resonance",
+      "children": []
+     },
+     {
+      "word": "Geometry",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "trio",
+    "children": [
+     {
+      "word": "Trident",
+      "children": []
+     },
+     {
+      "word": "Three-way",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+]

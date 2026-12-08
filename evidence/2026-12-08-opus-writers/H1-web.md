@@ -1,0 +1,114 @@
+- drive-thru speaker
+  - menu board
+    - scroll
+  - crackling
+    - crackling fire
+    - Rice Krispies
+  - feedback loop
+    - Larsen effect
+    - Ouroboros
+  - tinny
+    - tinny tin can
+- menu board
+  - Chalk dust
+    - Chalk outline
+    - Blackboard eraser
+  - Drive-thru speaker
+    - Drive-thru window
+    - Hush puppy
+  - Cafeteria lunch line
+    - Espresso shot
+    - Lunch lady's hairnet
+  - Neon sign flicker
+    - Vacancy
+    - Ballast
+  - Blackboard tallies
+    - Ouija
+    - cricket scoreboard
+- checkbox
+  - Chessboard
+    - Checkers
+  - Tick mark
+    - Ticket stub
+    - Tick-tock clock
+  - Bank deposit slip
+    - Paying-in book
+    - Lottery stub
+  - Permission box
+    - Velvet rope
+    - Hall pass
+  - Yes/no switch
+    - Flip-flop
+    - Dead man's switch
+- pointing finger
+  - Index
+    - catalog
+    - finger
+  - Accusation
+    - Scapegoat
+    - Accordion
+  - Uncle Sam
+    - Samuel Wilson
+    - Yankee Doodle
+  - Creation of Adam
+    - Mona Lisa
+    - Forbidden fruit
+  - Pointer
+    - Gnomon
+    - Pointer Sisters
+- combo number
+  - combo breaker
+    - circuit breaker
+    - kombucha
+  - tumbler lock
+    - Tumbleweed
+    - Highball glass
+  - Ocean's Eleven
+    - Hamburger
+  - Fibonacci
+    - Sunflower seeds
+    - Golden ratio
+  - Taco Bell value meal
+    - Cheap Tuesday budget
+- receipt
+  - Cash register
+    - Ka-ching
+    - Pinball tilt
+  - Carbon paper
+    - Dirty fingers
+  - Paper trail
+    - Hansel
+    - Tracing paper
+  - Receipt-ism
+    - Receipts
+    - Thermal paper
+  - Tax deduction
+    - Shoebox
+    - Loophole
+- alphabetical sequence
+  - alphabetical order
+    - Zyzzyva
+    - Abecedarian
+  - ABC song
+    - Jackson Five
+    - abacus
+  - spelling bee
+    - Anagram
+  - Zebra crossing
+    - pedestrian right of way
+    - Abbey Road
+  - primer on lettering
+    - gesso
+    - abecedarium
+- turn signal
+  - blinker
+    - Morse code
+  - winker
+    - Cheshire grin
+  - merge
+    - mergesort
+  - clicking
+    - Kaleidoscope-like "clicking" of a phone's ratchet
+  - hand signal
+    - semaphore
+    - tic-tac

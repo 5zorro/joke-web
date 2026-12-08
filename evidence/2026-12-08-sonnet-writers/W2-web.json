@@ -1,0 +1,562 @@
+[
+ {
+  "word": "menu",
+  "children": [
+   {
+    "word": "Bistro",
+    "children": [
+     {
+      "word": "Truffles",
+      "children": []
+     },
+     {
+      "word": "Parisian",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Mending",
+    "children": [
+     {
+      "word": "Stitching",
+      "children": []
+     },
+     {
+      "word": "Kintsugi",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Menuet",
+    "children": [
+     {
+      "word": "Minuet",
+      "children": []
+     },
+     {
+      "word": "Mutton",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Tasting",
+    "children": [
+     {
+      "word": "Palate",
+      "children": []
+     },
+     {
+      "word": "Umami",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Palette",
+    "children": [
+     {
+      "word": "Oil paint",
+      "children": []
+     },
+     {
+      "word": "Pallet",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "waiter",
+  "children": [
+   {
+    "word": "Tipped",
+    "children": [
+     {
+      "word": "Overturn",
+      "children": []
+     },
+     {
+      "word": "Prop",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Check",
+    "children": [
+     {
+      "word": "Checkmate",
+      "children": []
+     },
+     {
+      "word": "Checkered",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "White linen",
+    "children": [
+     {
+      "word": "Sterile",
+      "children": []
+     },
+     {
+      "word": "Summer breeze",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Service",
+    "children": [
+     {
+      "word": "Liturgy",
+      "children": []
+     },
+     {
+      "word": "Oil change",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Waiter-bearer",
+    "children": [
+     {
+      "word": "Table_service",
+      "children": []
+     },
+     {
+      "word": "Waitress",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ticket number",
+  "children": [
+   {
+    "word": "Lottery",
+    "children": [
+     {
+      "word": "Jackpot",
+      "children": []
+     },
+     {
+      "word": "Euphony",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Queue",
+    "children": [
+     {
+      "word": "Line",
+      "children": []
+     },
+     {
+      "word": "T-Queue (TQ)",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Stub",
+    "children": [
+     {
+      "word": "Cigar",
+      "children": []
+     },
+     {
+      "word": "Tree stump",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Validation",
+    "children": [
+     {
+      "word": "Checkmark",
+      "children": []
+     },
+     {
+      "word": "Parachute",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Incident",
+    "children": [
+     {
+      "word": "Microchip",
+      "children": []
+     },
+     {
+      "word": "Triage",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "counter",
+  "children": [
+   {
+    "word": "Countertop",
+    "children": [
+     {
+      "word": "Granite",
+      "children": []
+     },
+     {
+      "word": "Kitchen-sink",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Punchline",
+    "children": [
+     {
+      "word": "Guffaw",
+      "children": []
+     },
+     {
+      "word": "Pummel",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Counterweight",
+    "children": [
+     {
+      "word": "Gravity",
+      "children": []
+     },
+     {
+      "word": "Balanaced",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Counterculture",
+    "children": [
+     {
+      "word": "Tie-dye",
+      "children": []
+     },
+     {
+      "word": "Anarchy",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Cuckoo clock",
+    "children": [
+     {
+      "word": "Forest",
+      "children": []
+     },
+     {
+      "word": "Birdsong",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "receipt",
+  "children": [
+   {
+    "word": "crumpled",
+    "children": [
+     {
+      "word": "Paper_bag",
+      "children": []
+     },
+     {
+      "word": "Crunch",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "proof",
+    "children": [
+     {
+      "word": "Proofread",
+      "children": []
+     },
+     {
+      "word": "Moonshine",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "venn",
+    "children": [
+     {
+      "word": "Venom",
+      "children": []
+     },
+     {
+      "word": "Venn diagram",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "receipts (slang)",
+    "children": [
+     {
+      "word": "Proof",
+      "children": []
+     },
+     {
+      "word": "Ticking",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "re-ceive",
+    "children": [
+     {
+      "word": "Ceive",
+      "children": []
+     },
+     {
+      "word": "Antenna",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "queue",
+  "children": [
+   {
+    "word": "Wait",
+    "children": [
+     {
+      "word": "Loading",
+      "children": []
+     },
+     {
+      "word": "Stalemate",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Cue",
+    "children": [
+     {
+      "word": "Queue",
+      "children": []
+     },
+     {
+      "word": "Cue ball",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "U-shape",
+    "children": [
+     {
+      "word": "Crescent",
+      "children": []
+     },
+     {
+      "word": "U-turn",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Congestion",
+    "children": [
+     {
+      "word": "Traffic",
+      "children": []
+     },
+     {
+      "word": "Stutter",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Rhythm",
+    "children": [
+     {
+      "word": "Metronome",
+      "children": []
+     },
+     {
+      "word": "Syncopation",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "kitchen",
+  "children": [
+   {
+    "word": "Cast iron",
+    "children": [
+     {
+      "word": "Skillet",
+      "children": []
+     },
+     {
+      "word": "Industrial Revolution",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Sizzle",
+    "children": [
+     {
+      "word": "Cast iron",
+      "children": []
+     },
+     {
+      "word": "Backbone",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Gastronomy",
+    "children": [
+     {
+      "word": "Epicurean",
+      "children": []
+     },
+     {
+      "word": "Velvet",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Apron",
+    "children": [
+     {
+      "word": "Sourdough",
+      "children": []
+     },
+     {
+      "word": "Pearly-gates",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Backstage",
+    "children": [
+     {
+      "word": "Adrenaline",
+      "children": []
+     },
+     {
+      "word": "Velvet",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "buzzer",
+  "children": [
+   {
+    "word": "Game show",
+    "children": [
+     {
+      "word": "Buzzers",
+      "children": []
+     },
+     {
+      "word": "Studio lights",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Electric hum",
+    "children": [
+     {
+      "word": "Substation",
+      "children": []
+     },
+     {
+      "word": "Tinnitus",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Beep",
+    "children": [
+     {
+      "word": "Microwave",
+      "children": []
+     },
+     {
+      "word": "Textual notification",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Yellow line",
+    "children": [
+     {
+      "word": "Caution tape",
+      "children": []
+     },
+     {
+      "word": "Taxis",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Feedback loop",
+    "children": [
+     {
+      "word": "Echo",
+      "children": []
+     },
+     {
+      "word": "Biofeedback",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -21,6 +21,13 @@ a copy; read the book for the real thing.
 searches inside unattended research runs (results in slow-thinking's
 [EVIDENCE.md](https://github.com/5zorro/slow-thinking/blob/main/EVIDENCE.md)).
 
+**Does it help?** In two controlled tests (same prompt, fresh agents, a blind judge
+grouping jokes by premise), writers using the web produced more varied jokes than
+writers without it: with Opus 5.5 writers, 43-45 distinct premises per 60 jokes instead
+of 33, and two separate runs repeated each other less (9-12 of 30 jokes instead of 16).
+That is variety, not funniness, which hasn't been tested. Method, data and limits:
+[evidence/](evidence/README.md).
+
 ## Install
 
 The skill builds its web with the "blinded association web" defined in

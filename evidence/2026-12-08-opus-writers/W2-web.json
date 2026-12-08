@@ -1,0 +1,562 @@
+[
+ {
+  "word": "menu board",
+  "children": [
+   {
+    "word": "Neon",
+    "children": [
+     {
+      "word": "Cyberpunk",
+      "children": []
+     },
+     {
+      "word": "Fluorescent",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Fast-food",
+    "children": [
+     {
+      "word": "Drive-thru",
+      "children": []
+     },
+     {
+      "word": "Convenience",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Decision-paralysis",
+    "children": [
+     {
+      "word": "Stalemate",
+      "children": []
+     },
+     {
+      "word": "Tangled-web",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Chalkboard",
+    "children": [
+     {
+      "word": "Dusty",
+      "children": []
+     },
+     {
+      "word": "Eureka",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Selection",
+    "children": [
+     {
+      "word": "Curated",
+      "children": []
+     },
+     {
+      "word": "Sieve",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "pointing finger",
+  "children": [
+   {
+    "word": "Accusation",
+    "children": [
+     {
+      "word": "Fingerprint",
+      "children": []
+     },
+     {
+      "word": "Guilty",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Index",
+    "children": [
+     {
+      "word": "Fingerprint",
+      "children": []
+     },
+     {
+      "word": "Library",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Mime",
+    "children": [
+     {
+      "word": "Silent cinema",
+      "children": []
+     },
+     {
+      "word": "Mimeograph",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Scapegoat",
+    "children": [
+     {
+      "word": "Kidnapped",
+      "children": []
+     },
+     {
+      "word": "Gravel",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Pointy",
+    "children": [
+     {
+      "word": "Stiletto",
+      "children": []
+     },
+     {
+      "word": "Needlework",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "checkbox",
+  "children": [
+   {
+    "word": "Tick",
+    "children": [
+     {
+      "word": "Metronome",
+      "children": []
+     },
+     {
+      "word": "Ticking clock",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "To-do",
+    "children": [
+     {
+      "word": "Checklist",
+      "children": []
+     },
+     {
+      "word": "Dominoes",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Checkered",
+    "children": [
+     {
+      "word": "Chessboard",
+      "children": []
+     },
+     {
+      "word": "Checkered flag",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Satisfied",
+    "children": [
+     {
+      "word": "Satiety",
+      "children": []
+     },
+     {
+      "word": "Fullness",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Binary",
+    "children": [
+     {
+      "word": "Monochrome",
+      "children": []
+     },
+     {
+      "word": "Split_decision",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "drive-thru speaker",
+  "children": [
+   {
+    "word": "grease-stained",
+    "children": [
+     {
+      "word": "Garage",
+      "children": []
+     },
+     {
+      "word": "Grime",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "static",
+    "children": [
+     {
+      "word": "White noise",
+      "children": []
+     },
+     {
+      "word": "Stillness",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "convenience",
+    "children": [
+     {
+      "word": "Instant",
+      "children": []
+     },
+     {
+      "word": "Shortcut",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "monotone",
+    "children": [
+     {
+      "word": "Drone",
+      "children": []
+     },
+     {
+      "word": "Gray",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "window-shopping",
+    "children": [
+     {
+      "word": "Curiosity",
+      "children": []
+     },
+     {
+      "word": "Glass",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "take a number",
+  "children": [
+   {
+    "word": "Lottery",
+    "children": [
+     {
+      "word": "Jackpot",
+      "children": []
+     },
+     {
+      "word": "Ticket",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Waiting room",
+    "children": [
+     {
+      "word": "Patience",
+      "children": []
+     },
+     {
+      "word": "Sterile",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Queue",
+    "children": [
+     {
+      "word": "Line",
+      "children": []
+     },
+     {
+      "word": "Cue",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Bingo",
+    "children": [
+     {
+      "word": "Checkered",
+      "children": []
+     },
+     {
+      "word": "Sudden epiphany",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Queueing",
+    "children": [
+     {
+      "word": "Waiting",
+      "children": []
+     },
+     {
+      "word": "Lineup",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ranking",
+  "children": [
+   {
+    "word": "Podium",
+    "children": [
+     {
+      "word": "Gold medal",
+      "children": []
+     },
+     {
+      "word": "Mime",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Ladder",
+    "children": [
+     {
+      "word": "Clamber",
+      "children": []
+     },
+     {
+      "word": "Rung",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Tiers",
+    "children": [
+     {
+      "word": "T-shirt",
+      "children": []
+     },
+     {
+      "word": "Terraces",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Syllabus",
+    "children": [
+     {
+      "word": "Silicone",
+      "children": []
+     },
+     {
+      "word": "Choral",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Elo",
+    "children": [
+     {
+      "word": "Hello",
+      "children": []
+     },
+     {
+      "word": "Luminous",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "turn signal",
+  "children": [
+   {
+    "word": "Blinker",
+    "children": [
+     {
+      "word": "Turn signal",
+      "children": []
+     },
+     {
+      "word": "Blinky",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Decision",
+    "children": [
+     {
+      "word": "Crossroads",
+      "children": []
+     },
+     {
+      "word": "Dichotomy",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Precursor",
+    "children": [
+     {
+      "word": "Prelude",
+      "children": []
+     },
+     {
+      "word": "Tectonic",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Amber",
+    "children": [
+     {
+      "word": "Fossilized resin",
+      "children": []
+     },
+     {
+      "word": "Amber alert",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Intent",
+    "children": [
+     {
+      "word": "Sentience",
+      "children": []
+     },
+     {
+      "word": "Inkwell",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "waiter's notepad",
+  "children": [
+   {
+    "word": "Pencil lead",
+    "children": [
+     {
+      "word": "Graphite",
+      "children": []
+     },
+     {
+      "word": "Sketching",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Check",
+    "children": [
+     {
+      "word": "Checkmate",
+      "children": []
+     },
+     {
+      "word": "Tic-tac-toe",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Checkmate",
+    "children": [
+     {
+      "word": "Endgame",
+      "children": []
+     },
+     {
+      "word": "Grandmaster",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Carbon paper",
+    "children": [
+     {
+      "word": "Duplicates",
+      "children": []
+     },
+     {
+      "word": "Graphite",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Clatter",
+    "children": [
+     {
+      "word": "Chamber pots",
+      "children": []
+     },
+     {
+      "word": "Cacophony",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+]

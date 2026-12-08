@@ -1,0 +1,21 @@
+{"groups": [
+{"premise":"Defer: whatever's easiest for you","ids":["J006","J016","J044","J053","J062","J066","J067","J082","J108"]},
+{"premise":"Whatever you recommend, chef's choice","ids":["J052","J072","J107"]},
+{"premise":"Copy someone else's order","ids":["J004","J012","J039","J092","J110"]},
+{"premise":"After you, no you stalemate","ids":["J003","J022","J037","J047","J060","J063","J076","J088","J090","J105","J111"]},
+{"premise":"Vague order is a hostage note","ids":["J029","J058","J080"]},
+{"premise":"Ranking my needs, others first","ids":["J009","J020","J021","J035","J054","J078","J086","J117"]},
+{"premise":"Apologizing as the answer","ids":["J017","J042","J045","J087","J109"]},
+{"premise":"Indicate your order, translated","ids":["J010","J013","J019","J031","J040","J050"]},
+{"premise":"Please hold, important to us","ids":["J018","J032","J091","J093"]},
+{"premise":"Politeness toward inanimate things","ids":["J033","J051","J064","J095","J112","J113"]},
+{"premise":"Tip jar and tips are tiny","ids":["J001","J002"]},
+{"premise":"Ticket stub keepsake","ids":["J026","J048"]},
+{"premise":"Queue as data structure","ids":["J038","J057","J106"]},
+{"premise":"Customer is always right","ids":["J030","J055","J074","J097"]},
+{"premise":"Menu dictates what you get","ids":["J014","J070"]},
+{"premise":"No rush, take your time","ids":["J075","J099","J100"]},
+{"premise":"Timid, apologetic indicating","ids":["J024","J056","J068","J081"]},
+{"premise":"I don't want to be trouble","ids":["J027","J061"]},
+{"premise":"I'm easy, I'll eat anything","ids":["J065","J071","J119"]}
+]}

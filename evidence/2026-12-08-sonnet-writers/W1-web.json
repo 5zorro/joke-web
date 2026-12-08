@@ -1,0 +1,562 @@
+[
+ {
+  "word": "menu",
+  "children": [
+   {
+    "word": "Bistro",
+    "children": [
+     {
+      "word": "Tarnished copper",
+      "children": []
+     },
+     {
+      "word": "French windows",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Mene",
+    "children": [
+     {
+      "word": "Men",
+      "children": []
+     },
+     {
+      "word": "Neon",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Palette",
+    "children": [
+     {
+      "word": "Watercolor",
+      "children": []
+     },
+     {
+      "word": "Palate",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Tasting",
+    "children": [
+     {
+      "word": "Palate",
+      "children": []
+     },
+     {
+      "word": "Umami",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Curated",
+    "children": [
+     {
+      "word": "Museum",
+      "children": []
+     },
+     {
+      "word": "Curation",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "waiter",
+  "children": [
+   {
+    "word": "Clatter",
+    "children": [
+     {
+      "word": "Castanets",
+      "children": []
+     },
+     {
+      "word": "Cacophony",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Tip",
+    "children": [
+     {
+      "word": "Tipping point",
+      "children": []
+     },
+     {
+      "word": "Tiptoe",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Check",
+    "children": [
+     {
+      "word": "Chessboard",
+      "children": []
+     },
+     {
+      "word": "Checkmate",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Tablecloth",
+    "children": [
+     {
+      "word": "Picnic",
+      "children": []
+     },
+     {
+      "word": "Linens",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Sommelier",
+    "children": [
+     {
+      "word": "Velvet",
+      "children": []
+     },
+     {
+      "word": "Decanter",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "ticket stub",
+  "children": [
+   {
+    "word": "Admit one",
+    "children": [
+     {
+      "word": "Cinema ticket",
+      "children": []
+     },
+     {
+      "word": "Confession",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Litter",
+    "children": [
+     {
+      "word": "Scuttle",
+      "children": []
+     },
+     {
+      "word": "Wastepaper",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Gatecrash",
+    "children": [
+     {
+      "word": "Uninvited",
+      "children": []
+     },
+     {
+      "word": "Fence",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Memories",
+    "children": [
+     {
+      "word": "Sepia",
+      "children": []
+     },
+     {
+      "word": "Nostalgia",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Stubborn",
+    "children": [
+     {
+      "word": "Mule",
+      "children": []
+     },
+     {
+      "word": "Unyielding",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "queue",
+  "children": [
+   {
+    "word": "_Q_",
+    "children": [
+     {
+      "word": "Liquor",
+      "children": []
+     },
+     {
+      "word": "Quixotic",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "waiting_room",
+    "children": [
+     {
+      "word": "Anticipation",
+      "children": []
+     },
+     {
+      "word": "Fluorescent_hum",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "dequeue",
+    "children": [
+     {
+      "word": "LIFO",
+      "children": []
+     },
+     {
+      "word": "Queue-jump",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "onion",
+    "children": [
+     {
+      "word": "Tears",
+      "children": []
+     },
+     {
+      "word": "Layers",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "tuxedo",
+    "children": [
+     {
+      "word": "James Bond",
+      "children": []
+     },
+     {
+      "word": "Bowtie",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "receipt",
+  "children": [
+   {
+    "word": "cemetery",
+    "children": [
+     {
+      "word": "Petrichor",
+      "children": []
+     },
+     {
+      "word": "Hushing",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "scrip",
+    "children": [
+     {
+      "word": "Script",
+      "children": []
+     },
+     {
+      "word": "Scraper",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "receipted",
+    "children": [
+     {
+      "word": "Checked",
+      "children": []
+     },
+     {
+      "word": "Audit",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "fast_food",
+    "children": [
+     {
+      "word": "Drive-thru",
+      "children": []
+     },
+     {
+      "word": "Grease",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "evidence",
+    "children": [
+     {
+      "word": "Crime scene",
+      "children": []
+     },
+     {
+      "word": "Syllable",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "tip jar",
+  "children": [
+   {
+    "word": "Busker",
+    "children": [
+     {
+      "word": "Street performance",
+      "children": []
+     },
+     {
+      "word": "U-shaped tube",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Chime",
+    "children": [
+     {
+      "word": "Wind chimes",
+      "children": []
+     },
+     {
+      "word": "Zenith",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Gratitude",
+    "children": [
+     {
+      "word": "Harvest",
+      "children": []
+     },
+     {
+      "word": "Warmth",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Nickel",
+    "children": [
+     {
+      "word": "Arcade",
+      "children": []
+     },
+     {
+      "word": "Mint",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Jukebox",
+    "children": [
+     {
+      "word": "Neon",
+      "children": []
+     },
+     {
+      "word": "Nickel",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "kitchen",
+  "children": [
+   {
+    "word": "Sizzling",
+    "children": [
+     {
+      "word": "Cast iron",
+      "children": []
+     },
+     {
+      "word": "Heatwave",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Cast iron",
+    "children": [
+     {
+      "word": "Skillet",
+      "children": []
+     },
+     {
+      "word": "Industrial Revolution",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Whisk",
+    "children": [
+     {
+      "word": "Meringue",
+      "children": []
+     },
+     {
+      "word": "Quick",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Backstage",
+    "children": [
+     {
+      "word": "Adrenaline",
+      "children": []
+     },
+     {
+      "word": "Velvet",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Cumin",
+    "children": [
+     {
+      "word": "Taco",
+      "children": []
+     },
+     {
+      "word": "Symmetry",
+      "children": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "word": "sequence",
+  "children": [
+   {
+    "word": "DNA",
+    "children": [
+     {
+      "word": "Double helix",
+      "children": []
+     },
+     {
+      "word": "Dna-mite",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Braid",
+    "children": [
+     {
+      "word": "Corn_bread",
+      "children": []
+     },
+     {
+      "word": "Intertwine",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Next",
+    "children": [
+     {
+      "word": "Successor",
+      "children": []
+     },
+     {
+      "word": "Shortcut",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Chronicle",
+    "children": [
+     {
+      "word": "Tachyon",
+      "children": []
+     },
+     {
+      "word": "Inkwell",
+      "children": []
+     }
+    ]
+   },
+   {
+    "word": "Staccato",
+    "children": [
+     {
+      "word": "Morse code",
+      "children": []
+     },
+     {
+      "word": "Pointillism",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+]
