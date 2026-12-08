@@ -49,23 +49,30 @@ the web**: layer 1 is written about the topic alone, so the blind layers stay fr
 
 ## Step 2: Build the web
 
-Build a **blinded association web** with the topic as the root, exactly as defined in
-the slow-thinking rules' "Proxy search" step 2
-([slow-thinking](https://github.com/5zorro/slow-thinking), the one home of that
-procedure, expected as a clone beside this one). Its sizes, its no-Ollama fallback and
-what the calls may see are defined there, not here. You write the first layer; the
-blind words that follow are mostly unrelated to the topic, and that distance is the
-point.
+Build a **blinded association web** with the topic as the root. This step is the one
+home of that procedure; slow-thinking's proxy search builds its web the same way, from
+here.
 
-With Ollama running, this script makes those calls (never pass it the topic):
+1. **Layer 1, yours:** about 8 direct associations of the root. Here, the topic's
+   world: objects, places, people, processes.
+2. **Layers 2 and 3, blind:** each layer-1 word is expanded into up to 5 associations,
+   and each of those into up to 2 (about 50 calls, up to 128 words), by **one fresh
+   call per word that sees only that word**: not the root, not its siblings (a list of
+   siblings gives the topic away), not earlier answers. Blinding keeps the web from
+   collapsing back to the obvious, so the blind words are mostly unrelated to the
+   topic, and that distance is the point.
+3. **Who makes the calls:** they don't need to be smart, only many and unprimed. A small
+   local model at high temperature suits them best. With Ollama running, this script
+   makes them (never pass it the root):
 
-```
-python <this skill's folder>/scripts/blind_web.py --model <small local model> "cast iron pan" "flour" ...
-```
+   ```
+   python <this skill's folder>/scripts/blind_web.py --model <small local model> "cast iron pan" "flour" ...
+   ```
 
-Options are in the script's header (`--children`, `--temperature`, `--json`). It
-exits 1 if no call got an answer. Using the subagent fallback instead costs real
-tokens: say so to the user first.
+   Options are in the script's header (`--children`, `--temperature`, `--json`). It
+   exits 1 if no call got an answer. Without a local model, use a fresh subagent per
+   word on the cheapest model at low effort (for Claude, Haiku). That costs real
+   tokens: say so to the user first.
 
 Example root "food preparation": cast iron pan, flour, measuring scoops, precision
 kitchen scales, …
@@ -139,9 +146,10 @@ instead of a list. Freeplane is open source and saves maps as XML both sides can
 
 ## Related
 
-- The blinded web is shared with the proxy search in slow-thinking: one engine, two
-  checks (wordplay lenses here, shared mechanism and known outcome there). What the
-  proxy runs showed about each layer is in slow-thinking's EVIDENCE.md.
+- The blinded web (Step 2) is also the engine of the proxy search in
+  [slow-thinking](https://github.com/5zorro/slow-thinking): one engine, two checks
+  (wordplay lenses here, shared mechanism and known outcome there). What the proxy
+  runs showed about each layer is in slow-thinking's EVIDENCE.md.
 - `scripts/to_mindmap.py` draws a saved web (`--json`) as a radial SVG, for sharing.
 - mece-alien-brainstorm finds distant links between research fields; this finds them
   between words.

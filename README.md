@@ -37,25 +37,17 @@ As a Claude Code plugin (Claude Code 2.1.275 or later):
 /plugin install joke-web --marketplace 5zorro/joke-web
 ```
 
-The skill builds its web with the "blinded association web" defined in
-[slow-thinking](https://github.com/5zorro/slow-thinking), and expects that repo cloned
-beside this one:
-
-```bash
-git clone https://github.com/5zorro/slow-thinking.git
-git clone https://github.com/5zorro/joke-web.git
-```
-
 The web needs many tiny model calls, each fresh and shown only one word.
 `skills/joke-web/scripts/blind_web.py` (Python, standard library only) makes them
 against a local [Ollama](https://ollama.com) model; without one, the agent falls back
 to one cheap subagent per word, which costs real tokens.
 
-Without the plugin, link the skill's folder from the clone into your Claude skills
-folder, so the clone stays the one copy and `git pull` updates the skill:
+Without the plugin, clone this repo and link the skill's folder into your Claude
+skills folder, so the clone stays the one copy and `git pull` updates the skill:
 
 ```bash
 # Linux / macOS / WSL
+git clone https://github.com/5zorro/joke-web.git
 ln -s "$PWD/joke-web/skills/joke-web" ~/.claude/skills/joke-web
 ```
 
