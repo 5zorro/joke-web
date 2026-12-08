@@ -1,0 +1,20 @@
+# Private, kept local: notes and per-tool agent files
+openitems.md
+predictions.md
+CLAUDE.md
+.claude/
+.cursor/
+.codex/
+.aider*
+.windsurf/
+.continue/
+
+# Run outputs (webs, lens tables, joke drafts): private working material
+runs/
+__pycache__/
+
+# Outputs the scripts write next to their inputs (private working material)
+*.mm.bak
+*.mm.new
+*.web.json
+*.mindmap.svg
